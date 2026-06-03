@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 MSc Geoinformatics | Remote Sensing | GIS | Python
 --------------------------------------------------
 
-My interests include remote sensing, GIS, Earth observation and geospatial data science. I work with satellite imagery, spatial analysis and machine learning to study environmental and agricultural challenges.
+My interests include remote sensing, GIS, Earth observation and geospatial data science. I work with satellite imagery, spatial analysis and machine learning to extract meaningful insights from geospatial data.
 
 My academic experience covers land cover change analysis, land suitability assessment and agricultural monitoring. I have worked with Python, spatial data analysis, geospatial visualization and machine learning methods.
 
